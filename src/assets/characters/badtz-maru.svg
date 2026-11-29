@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 110" fill="none">
+  <!-- Motion lines -->
+  <path d="M16 62c-1 4-1 8 1 11M112 46c2 4 2 8 1 12" stroke="#3b3330" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Spiky Head & Body -->
+  <path d="M27 42l7-20 14 11 15-13 13 13 15-11 6 19c11 8 15 24 12 37-3 10-12 13-22 12-16 2-44 2-56-2-10-3-14-14-13-27 1-8 4-15 9-20Z" fill="#46484f" stroke="#262528" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Wing -->
+  <path d="M97 65c8 2 11 10 6 17-4 5-10 4-13-1" fill="#46484f" stroke="#262528" stroke-width="3" stroke-linecap="round"/>
+  <!-- Eyes -->
+  <path d="M38 61h24v9c0 6-6 9-12 9s-12-3-12-9v-9Z" fill="#fffdf9" stroke="#262528" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M68 61h24v9c0 6-6 9-12 9s-12-3-12-9v-9Z" fill="#fffdf9" stroke="#262528" stroke-width="2.6" stroke-linejoin="round"/>
+  <circle cx="51" cy="67" r="2.6" fill="#262528"/>
+  <circle cx="79" cy="67" r="2.6" fill="#262528"/>
+  <!-- Beak -->
+  <path d="M59 77l6-4 6 4-6 5-6-5Z" fill="#f7c844" stroke="#262528" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Blush lines -->
+  <path d="M31 76l-2 4M36 77l-2 4M91 77l2 4M96 76l2 4" stroke="#e9645b" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

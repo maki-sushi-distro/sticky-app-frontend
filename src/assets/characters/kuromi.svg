@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 135 115" fill="none">
+  <!-- Motion lines & Puff -->
+  <path d="M22 82l4 5M18 86l4 5M106 86l5-4M110 90l5-4" stroke="#3b3330" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Jester Hood -->
+  <path d="M32 54l-8-34 28 17c10-3 22-3 32 0l28-17-8 34c5 8 5 20-1 28-6 8-18 11-36 11s-30-3-36-11c-6-8-6-20 1-28Z" fill="#a893be" stroke="#3b3330" stroke-width="3.2" stroke-linejoin="round"/>
+  <circle cx="24" cy="20" r="4" fill="#a893be" stroke="#3b3330" stroke-width="2.6"/>
+  <circle cx="112" cy="20" r="4" fill="#a893be" stroke="#3b3330" stroke-width="2.6"/>
+  <!-- Puff -->
+  <path d="M104 52c5-4 12-1 11 5 4 2 3 9-3 9-1 4-8 4-10 0" fill="#fffdf9" stroke="#3b3330" stroke-width="2.6" stroke-linejoin="round"/>
+  <!-- Pink Skull -->
+  <circle cx="68" cy="46" r="6" fill="#f7b2c4"/>
+  <circle cx="65.8" cy="46" r="1.2" fill="#3b3330"/>
+  <circle cx="70.2" cy="46" r="1.2" fill="#3b3330"/>
+  <!-- Face -->
+  <ellipse cx="68" cy="73" rx="25" ry="18" fill="#fffdf9" stroke="#3b3330" stroke-width="2.8"/>
+  <path d="M51 73c2 2.5 5 2.5 7 0M78 73c2 2.5 5 2.5 7 0" stroke="#3b3330" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Paws -->
+  <ellipse cx="59" cy="89" rx="9" ry="5" fill="#fffdf9" stroke="#3b3330" stroke-width="2.6"/>
+  <ellipse cx="77" cy="89" rx="9" ry="5" fill="#fffdf9" stroke="#3b3330" stroke-width="2.6"/>
+</svg>

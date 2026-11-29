@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 115" fill="none">
+  <!-- Zzz -->
+  <path d="M16 16h12l-10 11h12M23 32h9l-7 8h9" stroke="#e4c265" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Hair -->
+  <path d="M31 64c-4-16 8-35 32-37 22-2 41 11 43 29 3 3 4 8 1 11-1 9-12 18-36 18-24 0-37-9-40-21Z" fill="#bce6f2" stroke="#3b3330" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Face -->
+  <path d="M40 65c8-5 38-5 48 2 1 10-8 18-24 18s-25-8-24-20Z" fill="#ffe8dc" stroke="#3b3330" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Sleeping Eyes -->
+  <path d="M49 71c2 3 6 3 8 0" stroke="#3b3330" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M72 71c2 3 6 3 8 0" stroke="#3b3330" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Pencil -->
+  <g transform="translate(24 58) rotate(-14)">
+    <rect x="0" y="6" width="9" height="22" rx="2" fill="#f7b35b" stroke="#3b3330" stroke-width="2.4"/>
+    <path d="M0 6l4.5-6 4.5 6H0Z" fill="#ffe5c4" stroke="#3b3330" stroke-width="2.2" stroke-linejoin="round"/>
+  </g>
+  <!-- Hands -->
+  <circle cx="31" cy="76" r="6" fill="#ffe8dc" stroke="#3b3330" stroke-width="2.8"/>
+  <ellipse cx="87" cy="84" rx="8" ry="6" fill="#ffe8dc" stroke="#3b3330" stroke-width="2.8"/>
+</svg>

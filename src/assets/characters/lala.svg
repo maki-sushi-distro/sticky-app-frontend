@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 135 115" fill="none">
+  <!-- Zzz -->
+  <path d="M98 22h11l-9 10h11M105 37h9l-7 8h9" stroke="#e4875e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Ponytail & Hair -->
+  <path d="M36 42c-14 4-22 18-16 29 4 7 11 10 17 9 6 7 18 11 33 11 22 0 36-10 36-26 0-17-15-31-36-31-14 0-25 3-34 8Z" fill="#ffd1d8" stroke="#3b3330" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Bow -->
+  <g transform="translate(36 28) rotate(-20)">
+    <path d="M0 5c-6-5-11-2-10 4 0 5 5 6 10 2Z" fill="#cbb2e3" stroke="#3b3330" stroke-width="2.2"/>
+    <path d="M4 5c6-5 11-2 10 4 0 5-5 6-10 2Z" fill="#cbb2e3" stroke="#3b3330" stroke-width="2.2"/>
+    <circle cx="2" cy="7" r="3.5" fill="#cbb2e3" stroke="#3b3330" stroke-width="2.2"/>
+  </g>
+  <!-- Face -->
+  <path d="M44 65c10-6 36-6 46 2 0 11-9 19-23 19s-23-8-23-21Z" fill="#ffe8dc" stroke="#3b3330" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Sleeping Eyes -->
+  <path d="M52 72c2 2.5 5 2.5 7 0M75 72c2 2.5 5 2.5 7 0" stroke="#3b3330" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Book -->
+  <path d="M49 82l18 4 18-4-4 14-14 3-14-3-4-14Z" fill="#ea8a54" stroke="#3b3330" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M67 86v13" stroke="#3b3330" stroke-width="2.2"/>
+  <!-- Hands -->
+  <circle cx="48" cy="87" r="5" fill="#ffe8dc" stroke="#3b3330" stroke-width="2.6"/>
+  <circle cx="86" cy="87" r="5" fill="#ffe8dc" stroke="#3b3330" stroke-width="2.6"/>
+</svg>

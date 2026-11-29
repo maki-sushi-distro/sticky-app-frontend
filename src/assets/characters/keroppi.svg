@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 115" fill="none">
+  <!-- Marks -->
+  <path d="M22 36l-3 14M16 40h8M15 47h7" stroke="#3b3330" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M111 32c5-5 15-4 16 4 1 6-6 9-11 12v4" stroke="#e66452" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="116" cy="59" r="2.2" fill="#e66452"/>
+  <!-- Body -->
+  <path d="M34 55c-8 12-6 29 7 35 12 6 46 6 58 0 13-6 15-23 7-35-10-12-62-12-72 0Z" fill="#d9ec9c" stroke="#3b3330" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Big Eyes -->
+  <circle cx="52" cy="36" r="18" fill="#fffdf9" stroke="#3b3330" stroke-width="3.2"/>
+  <circle cx="88" cy="36" r="18" fill="#fffdf9" stroke="#3b3330" stroke-width="3.2"/>
+  <circle cx="55" cy="38" r="3.2" fill="#3b3330"/>
+  <circle cx="85" cy="38" r="3.2" fill="#3b3330"/>
+  <!-- Cheeks & Mouth -->
+  <ellipse cx="38" cy="70" rx="6.5" ry="4.5" fill="#f7b7c2"/>
+  <ellipse cx="102" cy="70" rx="6.5" ry="4.5" fill="#f7b7c2"/>
+  <path d="M56 64l14 6 14-6" stroke="#3b3330" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Hands -->
+  <path d="M40 86c-3 6 2 11 8 8 4-2 5-6 3-9" fill="#d9ec9c" stroke="#3b3330" stroke-width="3" stroke-linecap="round"/>
+  <path d="M100 86c3 6-2 11-8 8-4-2-5-6-3-9" fill="#d9ec9c" stroke="#3b3330" stroke-width="3" stroke-linecap="round"/>
+</svg>

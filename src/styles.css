@@ -1,0 +1,41 @@
+
+@import "tailwindcss";
+
+@theme {
+  --font-cursive: "Caveat", cursive;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: #fffafb;
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(244, 114, 128, 0.18) 0px,
+      rgba(244, 114, 128, 0.18) 24px,
+      transparent 24px,
+      transparent 48px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(244, 114, 128, 0.18) 0px,
+      rgba(244, 114, 128, 0.18) 24px,
+      transparent 24px,
+      transparent 48px
+    );
+}
+

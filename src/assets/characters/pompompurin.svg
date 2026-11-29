@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 110" fill="none">
+  <!-- Sparkles & Bubble -->
+  <path d="M22 36l2-4M29 40l4-1M24 47l2 3M17 42l-4 1" stroke="#f5d078" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="34" cy="27" r="3" fill="#bce6f7"/>
+  <!-- Body & Floppy Ears -->
+  <path d="M36 42c-15 6-26 16-24 27 2 8 10 11 19 8 2 7 12 11 39 11 26 0 38-4 40-11 4-10 2-23-7-32 10-2 22-4 25-13 2-8-7-14-20-11-10 2-17 4-24 3-20-2-36 6-48 18Z" fill="#fce494" stroke="#3b3330" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Beret -->
+  <path d="M55 24c-2-10 11-18 24-15 11 2 17 10 14 17-12 3-27 2-38-2Z" fill="#b48356" stroke="#3b3330" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M73 10l2-4" stroke="#3b3330" stroke-width="2.8" stroke-linecap="round"/>
+  <!-- Sleeping Eyes & Mouth -->
+  <path d="M52 67c3 3 7 3 10 0" stroke="#3b3330" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M84 67c3 3 7 3 10 0" stroke="#3b3330" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M71 67l2 2 2-2" stroke="#3b3330" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Sleep Bubble -->
+  <circle cx="91" cy="54" r="13" fill="#eef9ff" fill-opacity="0.85" stroke="#cde8f5" stroke-width="2"/>
+  <path d="M86 47c2-2 5-2 7 0" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="121" cy="79" r="3" fill="#bce6f7" stroke="#8dc8e0" stroke-width="1.5"/>
+  <!-- Paws -->
+  <ellipse cx="44" cy="84" rx="9" ry="6" fill="#fce494" stroke="#3b3330" stroke-width="3"/>
+  <ellipse cx="103" cy="84" rx="9" ry="6" fill="#fce494" stroke="#3b3330" stroke-width="3"/>
+</svg>

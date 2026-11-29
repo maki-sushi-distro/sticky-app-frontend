@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 95" fill="none">
+  <defs>
+    <linearGradient id="stickyly-gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffc7e3" />
+      <stop offset="48%" stop-color="#ff99cc" />
+      <stop offset="52%" stop-color="#ff6eb4" />
+      <stop offset="100%" stop-color="#ff5ca8" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer hot-pink outline -->
+  <text
+    x="12"
+    y="66"
+    font-family="'Pacifico', 'Brush Script MT', 'Comic Sans MS', cursive"
+    font-size="52"
+    fill="#e6398f"
+    stroke="#e6398f"
+    stroke-width="14"
+    stroke-linejoin="round"
+    stroke-linecap="round"
+  >
+    Stickyly
+  </text>
+
+  <!-- Inner white outline -->
+  <text
+    x="12"
+    y="66"
+    font-family="'Pacifico', 'Brush Script MT', 'Comic Sans MS', cursive"
+    font-size="52"
+    fill="#ffffff"
+    stroke="#ffffff"
+    stroke-width="7.5"
+    stroke-linejoin="round"
+    stroke-linecap="round"
+  >
+    Stickyly
+  </text>
+
+  <!-- Glossy pink fill -->
+  <text
+    x="12"
+    y="66"
+    font-family="'Pacifico', 'Brush Script MT', 'Comic Sans MS', cursive"
+    font-size="52"
+    fill="url(#stickyly-gloss)"
+  >
+    Stickyly
+  </text>
+
+  <!-- Cute pink bow on the top-right -->
+  <g transform="translate(212 22) rotate(24)">
+    <path
+      d="M0 7c-9-9-18-4-17 5 0 8 9 10 17 3Z"
+      fill="#ff8cc6"
+      stroke="#e6398f"
+      stroke-width="2.8"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M7 7c9-9 18-4 17 5 0 8-9 10-17 3Z"
+      fill="#ff8cc6"
+      stroke="#e6398f"
+      stroke-width="2.8"
+      stroke-linejoin="round"
+    />
+    <circle
+      cx="3.5"
+      cy="10"
+      r="5"
+      fill="#ffb3d9"
+      stroke="#e6398f"
+      stroke-width="2.8"
+    />
+  </g>
+</svg>
